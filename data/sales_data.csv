@@ -1,0 +1,11 @@
+Order_Date,Product,Category,Region,Quantity,Sales
+2024-01-01,Laptop,Electronics,North,2,100000
+2024-01-05,Mouse,Accessories,South,5,2500
+2024-01-10,Keyboard,Accessories,East,3,4500
+2024-02-01,Laptop,Electronics,West,1,50000
+2024-02-15,Monitor,Electronics,North,2,30000
+2024-03-01,Mouse,Accessories,East,10,5000
+2024-03-10,Keyboard,Accessories,South,4,6000
+2024-04-01,Laptop,Electronics,North,3,150000
+2024-04-20,Monitor,Electronics,West,1,15000
+2024-05-01,Mouse,Accessories,South,8,4000
